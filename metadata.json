@@ -1,0 +1,6 @@
+{
+  "name": "The Basics College",
+  "description": "Complete school and college management system for The Basics College by Mani Developers with role-based password access, admissions, students, teachers, attendance, fees, exams, and cloud backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
